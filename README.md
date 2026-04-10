@@ -1,2 +1,3 @@
 # GitQuiz
-Understanding of GitHub
+Understanding of GitHub basics
+- Thato Mphahlele
